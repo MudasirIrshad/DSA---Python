@@ -1,4 +1,3 @@
-```md
 # Data Structures and Algorithms (DSA) in Python
 
 This repository is a **beginner-friendly guide to learning Data Structures and Algorithms using Python**.  
