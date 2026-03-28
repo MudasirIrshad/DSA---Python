@@ -77,6 +77,7 @@ class SinglyLL:
         print()
 
 
+
 obj = SinglyLL()
 obj.insertAtEnd(10)
 obj.insertAtEnd(20)
