@@ -51,7 +51,20 @@ class SinglyLL:
                 t1 = t1.next
 
     # Delete a node at a specific position in the linked list we first check if the head is None or not if it is None then we return otherwise we traverse the linked list until we find the node with the value to delete and then we make the next of the previous node point to the next of the node with the value to delete and then we return.
-    
+    def deleteAtPosition(self, value_to_delete):
+        t1 = self.head
+        prev = t1
+
+        if t1 is not None and t1.data == value_to_delete:
+            self.head = t1.next
+            return
+
+        while t1 is not None:
+            if t1.data == value_to_delete:
+                prev.next = t1.next
+                return
+            prev = t1
+            t1 = t1.next
 
 
     # To print the linked list we start from the head and we keep on printing the data of the current node and then we move to the next node until we reach the end of the linked list.
